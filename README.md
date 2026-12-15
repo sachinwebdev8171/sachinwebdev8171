@@ -1,42 +1,45 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=0EA5E9&center=true&vCenter=true&width=750&lines=Hi+there%2C+I'm+Sachin+Chauhan+%F0%9F%91%8B;Full-Stack+%26+Frontend+Web+Developer;400%2B+Websites+%26+Fintech+Portals+Delivered;Building+Fast%2C+Clean+%26+Scalable+Web+Apps" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=0EA5E9&center=true&vCenter=true&width=780&lines=Hi+there%2C+I'm+Sachin+Chauhan+%F0%9F%91%8B;Full-Stack+Web+Developer+(PHP+%7C+Next.js+%7C+JS);400%2B+Websites+Across+Multiple+Industries;Building+Fast%2C+Custom+%26+Scalable+Web+Solutions" alt="Typing SVG" />
 </div>
 
 ---
 
 ### 🚀 About Me
 
-I'm a **Web Developer** with hands-on experience delivering **400+ custom websites, fintech portals, and business web applications**. I focus on clean UI/UX, fast load speeds, and reliable digital solutions tailored for modern businesses.
+I'm a versatile **Full-Stack Web Developer** with **400+ websites delivered** across diverse industries and business niches. Whether it's a dynamic **PHP** backend, a modern **Next.js** web app, or a high-converting custom business portal, I build complete, end-to-end web solutions from scratch.
 
-- 🏆 **Track Record:** **400+ Websites** & custom web portals built and deployed
-- 💼 **Core Expertise:** Fintech & Loan Portals, Corporate & MSME Websites, Financial Calculators (EMI, CIBIL, Eligibility), and Custom Web Apps
+- 🏆 **Track Record:** **400+ Websites** & custom web platforms built, deployed, and maintained
+- 🌐 **All-Rounder Development:** E-commerce, Fintech & Loan Portals, Corporate & Agency Sites, Booking Systems, Dashboards, and Custom Web Apps
+- ⚙️ **Core Stack:** PHP, Next.js, React, JavaScript, Tailwind CSS, HTML5, CSS3 & MySQL
 - 🔒 **Client Work:** Majority of client projects are hosted in private repositories for data security and confidentiality
-- ⚡ **Workflow:** Automated deployments, responsive Tailwind/CSS architectures, and conversion-focused layouts
 
 ---
 
 ### 🛠️ Tech Stack & Tools
 
 <p align="left">
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
 </p>
 
 ---
 
-### 📊 What I Build Best
+### 📊 What I Build
 
-| Category | Solutions Delivered |
+| Domain | What I Deliver |
 | :--- | :--- |
-| **Fintech & Banking Portals** | Loan comparison platforms, EMI & eligibility calculators, CIBIL score tools, KYC & registration flows |
-| **Business & Corporate Sites** | High-converting landing pages, multi-page service portals, MSME & startup registration websites |
-| **Custom Web Tools** | Automated layout builders, interactive dashboards, responsive UI systems |
+| **Dynamic PHP & MySQL Apps** | Custom admin panels, CRM/lead portals, dynamic business websites, API integrations & database-driven platforms |
+| **Modern Next.js & React Apps** | Fast SEO-friendly web apps, interactive dashboards, modern UI/UX frontends & scalable web platforms |
+| **Multi-Niche Business Websites** | Fintech & loan portals, e-commerce stores, service agencies, real estate, education & custom client projects |
 
 ---
 
@@ -45,5 +48,5 @@ I'm a **Web Developer** with hands-on experience delivering **400+ custom websit
 </div>
 
 <p align="center">
-  <i>"Clean code, sharp design, and 400+ projects shipped."</i>
+  <i>"Any niche, any stack — 400+ websites shipped with clean code and sharp design."</i>
 </p>
