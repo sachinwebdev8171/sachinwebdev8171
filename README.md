@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=0EA5E9&center=true&vCenter=true&width=780&lines=Hi+there%2C+I'm+Sachin+Chauhan+%F0%9F%91%8B;Full-Stack+Web+Developer+(PHP+%7C+Next.js+%7C+JS);400%2B+Websites+Across+Multiple+Industries;Building+Fast%2C+Custom+%26+Scalable+Web+Solutions" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=0EA5E9&center=true&vCenter=true&width=780&lines=Sachin+Chauhan+%7C+Web+Dev+%F0%9F%91%8B;Full-Stack+Developer+(PHP+%7C+Next.js+%7C+JS);400%2B+Websites+Across+Multiple+Industries;Building+Fast%2C+Custom+%26+Scalable+Web+Solutions" alt="Typing SVG" />
 </div>
 
 ---
 
-### 🚀 About Me
+### 🚀 About Me — Sachin Chauhan | Web Dev
 
 I'm a versatile **Full-Stack Web Developer** with **400+ websites delivered** across diverse industries and business niches. Whether it's a dynamic **PHP** backend, a modern **Next.js** web app, or a high-converting custom business portal, I build complete, end-to-end web solutions from scratch.
 
@@ -48,5 +48,5 @@ I'm a versatile **Full-Stack Web Developer** with **400+ websites delivered** ac
 </div>
 
 <p align="center">
-  <i>"Any niche, any stack — 400+ websites shipped with clean code and sharp design."</i>
+  <i>"Sachin Chauhan | Web Dev — Any niche, any stack, 400+ websites shipped."</i>
 </p>
