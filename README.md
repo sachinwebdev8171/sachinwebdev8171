@@ -1,21 +1,22 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=0EA5E9&center=true&vCenter=true&width=780&lines=Sachin+Chauhan+%7C+Web+Dev+%F0%9F%91%8B;Full-Stack+Developer+(PHP+%7C+Next.js+%7C+JS);400%2B+Websites+Across+Multiple+Industries;Building+Fast%2C+Custom+%26+Scalable+Web+Solutions" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=0EA5E9&center=true&vCenter=true&width=820&lines=Sachin+Chauhan+%7C+Web+Dev+%F0%9F%91%8B;Full-Stack+Developer+%26+Web+Designer+(PHP+%7C+Next.js);400%2B+Websites+Delivered+%7C+End-to-End+Web+Solutions;Domains%2C+DNS%2C+CDN%2C+SMTP+Mail+Setup+%26+Bug+Fixing" alt="Typing SVG" />
 </div>
 
 ---
 
 ### 🚀 About Me — Sachin Chauhan | Web Dev
 
-I'm a versatile **Full-Stack Web Developer** with **400+ websites delivered** across diverse industries and business niches. Whether it's a dynamic **PHP** backend, a modern **Next.js** web app, or a high-converting custom business portal, I build complete, end-to-end web solutions from scratch.
+I'm an end-to-end **Full-Stack Web Developer & Web Designer** with **400+ websites delivered** across diverse industries. From crafting clean UI/UX designs and building dynamic **PHP** & **Next.js** web apps to handling **domains, DNS, CDN, SMTP email setups, bug fixing, and QA testing**, I manage the complete web lifecycle from scratch to live deployment.
 
-- 🏆 **Track Record:** **400+ Websites** & custom web platforms built, deployed, and maintained
-- 🌐 **All-Rounder Development:** E-commerce, Fintech & Loan Portals, Corporate & Agency Sites, Booking Systems, Dashboards, and Custom Web Apps
+- 🏆 **Track Record:** **400+ Websites** & custom web platforms designed, developed, and deployed
+- 🎨 **Design to Deployment:** Responsive Web Design (UI/UX), Full-Stack Development, Cross-Browser Testing & Bug Resolution
+- 🌐 **Server, Domain & Mail Ops:** Domain Management, DNS Records (A, CNAME, MX, TXT/SPF/DKIM), CDN Setup (Cloudflare), Hosting Migrations & Business Email / SMTP Configuration
 - ⚙️ **Core Stack:** PHP, Next.js, React, JavaScript, Tailwind CSS, HTML5, CSS3 & MySQL
 - 🔒 **Client Work:** Majority of client projects are hosted in private repositories for data security and confidentiality
 
 ---
 
-### 🛠️ Tech Stack & Tools
+### 🛠️ Tech Stack & Infrastructure Tools
 
 <p align="left">
   <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
@@ -26,20 +27,23 @@ I'm a versatile **Full-Stack Web Developer** with **400+ websites delivered** ac
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Cloudflare_CDN-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
+  <img src="https://img.shields.io/badge/cPanel_%26_Hosting-FF6C2C?style=for-the-badge&logo=cpanel&logoColor=white" alt="cPanel" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </p>
 
 ---
 
-### 📊 What I Build
+### 📊 Complete End-to-End Services & Expertise
 
-| Domain | What I Deliver |
+| Area | What I Handle |
 | :--- | :--- |
-| **Dynamic PHP & MySQL Apps** | Custom admin panels, CRM/lead portals, dynamic business websites, API integrations & database-driven platforms |
-| **Modern Next.js & React Apps** | Fast SEO-friendly web apps, interactive dashboards, modern UI/UX frontends & scalable web platforms |
-| **Multi-Niche Business Websites** | Fintech & loan portals, e-commerce stores, service agencies, real estate, education & custom client projects |
+| **Web Design & UI/UX** | Modern, responsive layouts, landing pages, mobile-first design & high-converting business interfaces |
+| **Full-Stack Development** | Dynamic **PHP & MySQL** portals, **Next.js & React** web apps, custom dashboards, APIs & e-commerce sites |
+| **Domain, DNS & CDN Setup** | Domain configuration, DNS propagation, SSL certificates, **Cloudflare CDN**, speed optimization & server migrations |
+| **Business Mail & SMTP** | Custom domain email setup, **SMTP integration**, SPF/DKIM/DMARC deliverability fixes & transactional mail flows |
+| **Testing & Bug Fixing** | Debugging legacy PHP/JS code, UI responsiveness fixes, security patching & end-to-end website QA testing |
 
 ---
 
@@ -48,5 +52,5 @@ I'm a versatile **Full-Stack Web Developer** with **400+ websites delivered** ac
 </div>
 
 <p align="center">
-  <i>"Sachin Chauhan | Web Dev — Any niche, any stack, 400+ websites shipped."</i>
+  <i>"Sachin Chauhan | Web Dev — Design, Development, Domains, DNS, SMTP & Testing — 400+ websites shipped."</i>
 </p>
